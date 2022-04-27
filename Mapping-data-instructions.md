@@ -18,7 +18,10 @@ Probably most common case.
 - if there is a building passage, is it for vehicles or pedestrians?
 - if the passage is the primary route to staircase entrances, it is important that it is modeled to OSM
 - building passage is marked as service road, structure: tunnel, type: building_passage, or tunnel=building_passage in tags
-### 
+### Infoboards
+These images are handy when marking the door letters later on.
+### Walls, fences etc.
+Since OLMap has automatic generation for path to the door, it is good to have walls, fences and other obstacles marked, so that the paths won't be created to impossible places.
 # Tags
 ## keypads:
 * description = with keycode **or**

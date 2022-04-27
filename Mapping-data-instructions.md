@@ -9,7 +9,7 @@ Probably most common case.
 - is the entrance type correct? (eg. workplace vs. staircase)
 - is the entrance connected to street in OSM with stairs, walkpath eg.?
 - check that the entrance letter is included!
-- remember difference with 3A and 3a A. [www.kuntaliitto.fi]
+- remember difference with 3A and 3a A. [[https://www.kuntaliitto.fi]]
 ### Port and possible building passage
 #### Things to check
 - is the port type correct?

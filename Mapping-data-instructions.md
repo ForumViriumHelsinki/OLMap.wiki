@@ -10,11 +10,15 @@ Probably most common case.
 - is the entrance connected to street in OSM with stairs, walkpath eg.?
 - check that the entrance letter is included!
 - remember difference with 3A and 3a A. [[https://www.kuntaliitto.fi]]
-### Port and possible building passage
+- OSM does not need the street name or number for the entrance. Those are, by default, included in the building itself. Entrance letter is needed though.
+### Gates and possible building passage
 #### Things to check
-- is the port type correct?
-- does the port link to OSM port?
-
+- is the gate type correct?
+- does the gate link to OSM port?
+- if there is a building passage, is it for vehicles or pedestrians?
+- if the passage is the primary route to staircase entrances, it is important that it is modeled to OSM
+- building passage is marked as service road, structure: tunnel, type: building_passage, or tunnel=building_passage in tags
+### 
 # Tags
 ## keypads:
 * description = with keycode **or**

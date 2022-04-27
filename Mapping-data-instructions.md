@@ -1,3 +1,20 @@
+## Use cases
+### Entrance to workplace
+Probably most common case.
+#### Things to check (in verification)
+- is the entrance linked to correct entrance in OSM?
+- is location correct? especially in relation to neighbouring elements.
+- are the stairs added? and do the stairs run to right direction in OSM?
+- is there a workplace there and is it linked?
+- is the entrance type correct? (eg. workplace vs. staircase)
+- is the entrance connected to street in OSM with stairs, walkpath eg.?
+- check that the entrance letter is included!
+- remember difference with 3A and 3a A. [www.kuntaliitto.fi]
+### Port and possible building passage
+#### Things to check
+- is the port type correct?
+- does the port link to OSM port?
+
 # Tags
 ## keypads:
 * description = with keycode **or**

@@ -22,6 +22,8 @@ Probably most common case.
 These images are handy when marking the door letters later on.
 ### Walls, fences etc.
 Since OLMap has automatic generation for path to the door, it is good to have walls, fences and other obstacles marked, so that the paths won't be created to impossible places.
+### Workplaces
+- is the level correct? Level 0 is ground level. Usual mistake is that ground level is marked as 1.
 # Tags
 ## keypads:
 * description = with keycode **or**

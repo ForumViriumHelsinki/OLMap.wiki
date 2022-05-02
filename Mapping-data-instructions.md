@@ -4,7 +4,7 @@ Probably most common case.
 #### Things to check (in verification)
 - is the entrance linked to correct entrance in OSM?
 - is location correct? especially in relation to neighbouring elements.
-- are the stairs added? and do the stairs run to right direction in OSM?
+- are the stairs added? and do the stairs run to right direction in OSM? (the direction of the arrow is up or down marked to OSM)
 - is there a workplace there and is it linked?
 - is the entrance type correct? (eg. workplace vs. staircase)
 - is the entrance connected to street in OSM with stairs, walkpath eg.?

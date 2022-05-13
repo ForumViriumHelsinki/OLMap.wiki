@@ -23,8 +23,14 @@ These images are handy when marking the door letters later on.
 ### Walls, fences etc.
 Since OLMap has automatic generation for path to the door, it is good to have walls, fences and other obstacles marked, so that the paths won't be created to impossible places.
 ### Workplaces
-- is the level correct? Level 0 is ground level. Usual mistake is that ground level is marked as 1.
+- Workplaces can be created as separate points, or to the same point as entrance to the workplace. If there are multiple entrances in a large area, it might be clearer to have separate point for the workplace. In Openstreetmap they are separate points anyway.
+- type is necessary. Not all types found from OSM are in OLMap, but choose the most relevant.
+- many workplaces have been created or modified in OSM by other actors than OLMap users. If the information is not blatantly wrong, it is better to keep the data in OSM untouched and just try to get good enough mapping to OLMap.
+- Check that the level is correct. Level 0 is ground level. Usual mistake is that ground level is marked as 1.
+- opening_hours format is Dd-Dd hh:mm-hh:mm, Dd hh:mm-hh:mm. Example: Mo-Fr 10:00-20:00, Sa 10:00-18:00
 # Tags
+## addr:street & addr:housenumber
+* are street address and housenumber needed?
 ## keypads:
 * description = with keycode **or**
 * door:keypad = yes  

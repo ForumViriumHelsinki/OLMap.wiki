@@ -24,6 +24,7 @@ Probably most common case.
 - if there is a building passage, is it for vehicles or pedestrians?
 - if the passage is the primary route to staircase entrances, it is important that it is modeled to OSM
 - building passage is marked as service road, structure: tunnel, type: building_passage, or tunnel=building_passage in tags
+- check that the level for street level building passage is 0. This is has been many times wrong in OSM. Usually it is -1, which means underground. 
 
 ### Infoboards
 - These images are handy when marking the door letters later on.

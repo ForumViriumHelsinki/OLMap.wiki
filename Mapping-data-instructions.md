@@ -25,7 +25,8 @@ Since OLMap has automatic generation for path to the door, it is good to have wa
 ### Workplaces
 - Workplaces can be created as separate points, or to the same point as entrance to the workplace. If there are multiple entrances in a large area, it might be clearer to have separate point for the workplace. In Openstreetmap they are separate points anyway.
 - type is necessary. Not all types found from OSM are in OLMap, but choose the most relevant.
-- many workplaces have been created or modified in OSM by other actors than OLMap users. If the information is not blatantly wrong, it is better to keep the data in OSM untouched and just try to get good enough mapping to OLMap.
+- Before adding workplace to OSM, check from OSM if the workplace has already been created.  many workplaces have been created or modified in OSM by other actors than OLMap users. 
+- If the workplace information in OSM is in format not supported by OLMap, but not blatantly wrong, it is better to keep the data in OSM untouched and just try to get good enough version to OLMap.
 - Check that the level is correct. Level 0 is ground level. Usual mistake is that ground level is marked as 1.
 - opening_hours format is Dd-Dd hh:mm-hh:mm, Dd hh:mm-hh:mm. Example: Mo-Fr 10:00-20:00, Sa 10:00-18:00
 # Tags
